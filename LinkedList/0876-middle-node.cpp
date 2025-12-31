@@ -3,6 +3,8 @@ class Solution
 public:
     ListNode *middleNode(ListNode *head)
     {
+        // Starting both pointers at the head keeps slow one hop along for each pair of fast
+        // hops.
         ListNode *fast = head;
         ListNode *slow = head;
 
