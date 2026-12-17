@@ -1,100 +1,19 @@
 # LeetCode Solutions
 
-![Language](https://img.shields.io/badge/language-C%2B%2B-blue)
-![Platform](https://img.shields.io/badge/platform-LeetCode-orange)
-![Status](https://img.shields.io/badge/status-in_progress-brightgreen)
+A C++ practice notebook organized by topic and problem number. The index describes the current state of each exercise.
 
-A growing collection of my [LeetCode](https://leetcode.com) solutions in C++, organized by topic and following the [NeetCode](https://neetcode.io) roadmap. Every solution includes a short note on the approach and its time and space complexity.
+## Exercise index
 
-The goal of this repository is to build strong fundamentals in data structures and algorithms by learning recurring problem-solving patterns instead of memorizing individual answers.
+| Problem | Topic | Current state |
+| --- | --- | --- |
+| [0001 · Two Sum](Arrays/Hashing/0001-two-sum.cpp) | Arrays and hashing | Console scaffold awaiting the solution |
+| [0206 · Reverse Linked List](LinkedList/0206-reverse-list.cpp) | Linked list | Draft showing the pointer updates for a reversal step |
+| [0876 · Middle of the Linked List](LinkedList/0876-middle-node.cpp) | Linked list | Slow and fast pointers, with the second middle selected for even lengths |
 
----
+## Platform and local testing
 
-## Repository Structure
+LeetCode supplies the `ListNode` definition and problem driver. For local testing, provide a compatible node type in a separate harness and call the method directly. The in-file `main()` functions set up console I/O.
 
-```
-leetcode-solutions/
-├── Arrays/
-│   └── Hashing/
-│       └── TwoSum.cpp
-├── TwoPointers/
-├── Stack/
-├── BinarySearch/
-├── LinkedList/
-├── Trees/
-└── README.md
-```
+## Practice workflow
 
-Solutions are grouped by topic, and each file is named after the problem it solves.
-
----
-
-## Solution Format
-
-Each file starts with a short header comment so a solution can be understood at a glance:
-
-```cpp
-// LeetCode 1 - Two Sum
-// Approach: hash map of value -> index; for each x, look up (target - x)
-// Time: O(n) | Space: O(n)
-```
-
----
-
-## Progress
-
-| Topic              | Easy | Medium | Hard | Total |
-|--------------------|:----:|:------:|:----:|:-----:|
-| Arrays & Hashing   |  1   |   0    |  0   |   1   |
-| Two Pointers       |  0   |   0    |  0   |   0   |
-| Stack              |  0   |   0    |  0   |   0   |
-| Binary Search      |  0   |   0    |  0   |   0   |
-| Linked List        |  0   |   0    |  0   |   0   |
-| Trees              |  0   |   0    |  0   |   0   |
-| **Total**          | **1**| **0**  | **0**| **1** |
-
-*Updated as new problems are solved.*
-
----
-
-## Approach
-
-1. Attempt each problem independently for 20-30 minutes.
-2. If stuck, study the solution until the underlying pattern is clear, then re-solve it from scratch without looking.
-3. Document the approach and complexity in the file header.
-4. Revisit difficult problems after a few days to check retention.
-
----
-
-## Running a Solution Locally
-
-Solutions are written for the LeetCode `Solution` class format. To test one locally, add a `main()` that calls the method, then compile:
-
-```bash
-g++ -std=c++17 Arrays/Hashing/TwoSum.cpp -o solution
-./solution
-```
-
----
-
-## Topics Covered (Planned)
-
-- Arrays & Hashing
-- Two Pointers
-- Sliding Window
-- Stack
-- Binary Search
-- Linked List
-- Trees
-- Heap / Priority Queue
-- Backtracking
-- Graphs
-- Dynamic Programming
-
----
-
-## About
-
-I'm a Software Engineering student at FAST-NUCES Lahore, building problem-solving skills alongside my Data Structures coursework and working toward strong fundamentals for higher studies and a career in software engineering.
-
-GitHub: [@aliabdullah-se](https://github.com/aliabdullah-se)
+Group files by topic and use a zero-padded problem number in the filename. Record the approach and complexity once an implementation is ready to review.
