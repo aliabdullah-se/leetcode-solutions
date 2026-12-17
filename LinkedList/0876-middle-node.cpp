@@ -12,6 +12,7 @@ public:
             fast = fast->next->next;
         }
 
+        // For an even-length list, slow ends at the second of the two middle nodes.
         return slow;
     }
 };
