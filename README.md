@@ -14,6 +14,18 @@ A C++ practice notebook organized by topic and problem number. The index describ
 
 LeetCode supplies the `ListNode` definition and problem driver. For local testing, provide a compatible node type in a separate harness and call the method directly. The in-file `main()` functions set up console I/O.
 
+## Worked example · Middle of the Linked List
+
+In [0876](LinkedList/0876-middle-node.cpp), the fast pointer travels twice as far as the slow pointer. For a nonempty acyclic list, the returned node is at zero-based index `length / 2` using integer division.
+
+| Input | Returned node |
+| --- | --- |
+| `7` | 7 |
+| `1 → 2 → 3 → 4 → 5` | 3 |
+| `1 → 2 → 3 → 4 → 5 → 6` | 4 |
+
+The traversal takes **O(n)** time and **O(1)** auxiliary space. In a harness, compare node addresses as well as values so duplicate values cannot hide an off-by-one error.
+
 ## Practice workflow
 
 Group files by topic and use a zero-padded problem number in the filename. Record the approach and complexity once an implementation is ready to review.
