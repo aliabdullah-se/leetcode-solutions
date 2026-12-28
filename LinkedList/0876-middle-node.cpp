@@ -6,6 +6,8 @@ public:
         ListNode *fast = head;
         ListNode *slow = head;
 
+        // Short-circuit evaluation checks the current node before reading
+        // its link. The second hop may safely land on null.
         while (fast != NULL && fast->next != NULL)
         {
             slow = slow->next;
