@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="142" viewBox="0 0 1000 142" role="img" aria-labelledby="title">
+<title id="title">Start · 1    2    3    4  /  Two speeds · Slow +1   /   Fast +2  /  Middle node · Return node 3</title>
+<rect width="1000" height="142" rx="16" fill="#181d33"/>
+<path d="M32 1H968" stroke="#76e3bf" stroke-width="2" opacity=".7"/>
+<g transform="translate(34 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#76e3bf" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M9 15L15 9M8 10L5 13A4 4 0 0 0 11 19L14 16M10 8L13 5A4 4 0 0 1 19 11L16 14" fill="none" stroke="#76e3bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Start</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">1    2    3    4</text></g>
+<path d="M287 71H304M297 64L304 71L297 78" fill="none" stroke="#76e3bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(362 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#76e3bf" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M6 21V16Q6 12 12 12Q18 12 18 8V3M6 15V3M3 6L6 3L9 6M15 6L18 3L21 6" fill="none" stroke="#76e3bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Two speeds</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Slow +1   /   Fast +2</text></g>
+<path d="M287 71H304M297 64L304 71L297 78" fill="none" stroke="#76e3bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(690 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#76e3bf" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M12 22Q4 13 4 10A8 8 0 1 1 20 10Q20 13 12 22ZM15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10" fill="none" stroke="#76e3bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Middle node</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Return node 3</text></g>
+</g>
+</svg>
