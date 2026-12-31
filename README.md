@@ -1,5 +1,7 @@
 # LeetCode Solutions
 
+![Start · 1    2    3    4  /  Two speeds · Slow +1   /   Fast +2  /  Middle node · Return node 3](.github/images/guide.svg)
+
 A C++ practice notebook organized by topic and problem number. The index describes the current state of each exercise.
 
 ## Exercise index
@@ -25,6 +27,12 @@ In [0876](LinkedList/0876-middle-node.cpp), the fast pointer travels twice as fa
 | `1 → 2 → 3 → 4 → 5 → 6` | 4 |
 
 The traversal takes **O(n)** time and **O(1)** auxiliary space. In a harness, compare node addresses as well as values so duplicate values cannot hide an off-by-one error.
+
+## Trace both pointers
+
+For `1 → 2 → 3 → 4`, both pointers start at node 1. After the first pass they point to 2 and 3. On the next pass the slow pointer reaches 3 while the fast pointer moves past 4. The loop stops and returns node 3.
+
+The guard checks `fast` before reading `fast->next`. For an empty list, the first condition fails immediately. For a single node, the second condition fails and the original head is returned.
 
 ## Practice workflow
 
